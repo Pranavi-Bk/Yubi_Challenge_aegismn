@@ -2,8 +2,8 @@
 
 **Candidate Name:** Bayapureddy Kotla Pranavi  
 **Institution & Roll Identifier:** Vellore Institute of Technology | 23BIT0314  
-**GitHub Repository Link:** [Add public repository URL]  
-**Target Commit Hash:** [Fill after final commit]
+**GitHub Repository Link:** [https://github.com/Pranavi-Bk/Yubi_Challenge_aegismn]  
+**Target Commit Hash:** [7651c3cbbcb3d1b4d6c74bbee9d4bd4c58a48844]
 
 ## 1. Problem Definition
 Build an automated two-sided quoting agent that seeks spread capture while limiting inventory accumulation and avoiding adverse selection from informed or toxic order flow.
